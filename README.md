@@ -23,7 +23,7 @@ Skills then show up as `/csf:<name>`. To use them in a project, commit a `.claud
 
 | Phase | Skill | What it does |
 |---|---|---|
-| Overview | `ticket-flow` | Where a ticket stands in the workflow, and the next step |
+| Overview | `ticket-flow` | Which step a ticket or topic is at, and the next skill |
 | Decide | `grilling`, `grill-with-docs` | Stress-test a plan until every decision is made |
 | | `domain-terms-modeling` | Sharpen the glossary and record decisions as ADRs |
 | | `codebase-design` | Vocabulary and tests for deep modules |
@@ -34,6 +34,6 @@ Skills then show up as `/csf:<name>`. To use them in a project, commit a `.claud
 | Prove | `verify` | See the change working in the running app |
 | Review | `review-fix-loop`, `review-fix-loop-setup` | Reviewer and fixer rounds on a branch |
 | PR | `pr-ready`, `pr` | Get the branch ready; write the PR body |
-| Finish | `finish-ticket` | Update the spec and write the closing comment |
+| Finish | `ticket-flow` | After merge: suggests marking the ticket done |
 | Any time | `research`, `teach`, `handoff`, `wait-what` | Research to a file, learn a concept, hand off a session, clear up a misunderstanding |
 | After a session | `retro`, `writing-for-agents` | Find what to improve in the agent's setup; how to write skills and CLAUDE.md |

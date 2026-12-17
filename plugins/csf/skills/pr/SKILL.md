@@ -38,6 +38,16 @@ Skip all preambles and keep prose brief. Use the user's domain language from the
 
 When the work has a ticket in the project's issue tracker (as the repo's CLAUDE.md or docs describe it; GitHub Issues if nothing says otherwise) and the project uses ticket keys (`ABC-123`, `#123`), put the key in the PR title.
 
+With a GitHub issue as the ticket, end the body with `Closes #<issue>` so the merge closes it, and add a section before it:
+
+```markdown
+## Different from the issue
+
+<each decision that differs from the issue's spec, with its reason; or "Nothing">
+```
+
+A difference with no known reason: ask the user.
+
 ### Summary
 
 Pick the smallest view that makes the key point clear.
