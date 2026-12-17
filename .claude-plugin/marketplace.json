@@ -1,0 +1,12 @@
+{
+  "name": "claude-skills",
+  "description": "Caroline's own Claude Code skills, general enough for any project.",
+  "owner": { "name": "Caroline-Sophie" },
+  "plugins": [
+    {
+      "name": "csf",
+      "source": "./plugins/csf",
+      "description": "Caroline's own skills."
+    }
+  ]
+}
